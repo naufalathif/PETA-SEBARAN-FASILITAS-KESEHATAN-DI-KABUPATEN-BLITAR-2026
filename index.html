@@ -22,15 +22,14 @@
         }
         </style>
         <title>PETA PERSEBARAN FASILITAS KESEHATAN DI KABUPATEN BLITAR</title>
-        </head>
+       </head>
     <body>
-<marquee behavior="scroll" direction="left" scrollamount="6" style="color: #7F00FF; font-weight: bold; font-size: 22px; background-color: rgba(255, 255, 255, 0.85); padding: 12px 0px; position: absolute; top: 0; left: 0; z-index: 1000; width: 100%; border-bottom: 1px solid #ccc; box-shadow: 0px 2px 5px rgba(0,0,0,0.1);">
+<marquee behavior="scroll" direction="left" scrollamount="6" style="color: #ff0000; font-weight: bold; font-size: 22px; background-color: rgba(255, 255, 255, 0.85); padding: 12px 0px; position: absolute; top: 0; left: 0; z-index: 1000; width: 100%; border-bottom: 1px solid #ccc; box-shadow: 0px 2px 5px rgba(0,0,0,0.1);">
             PETA SEBARAN FASILITAS KESEHATAN DI KABUPATEN BLITAR - NAUFAL ATHIF MUHAMMAD 11231010000049 - PEMINATAN EPIDEMIOLOGI
         </marquee>
 
         <div id="map">
         </div>
-
 <audio controls loop style="position:absolute;bottom:50px;left:30px;z-index:9999;">
     <source src="audio/backsound.mp3" type="audio/mpeg">
 </audio>
@@ -52,7 +51,7 @@
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
-        }).fitBounds([[-8.426372371035795,111.8153642719946],[-7.915761878943437,112.725543402284]]);
+        }).fitBounds([[-8.399977176257401,111.82446606329749],[-7.889366684165044,112.7346451935869]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
@@ -206,8 +205,10 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_bataskecamatan3_1_0() {
-            return {
+        function style_bataskecamatan3_1_0(feature) {
+            switch(String(feature.properties['WADMKC'])) {
+                case 'BAKUNG':
+                    return {
                 pane: 'pane_bataskecamatan3_1',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
@@ -217,8 +218,325 @@
                 weight: 1.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(213,180,60,1.0)',
+                fillColor: 'rgba(128,217,134,1.0)',
                 interactive: true,
+            }
+                    break;
+                case 'BINANGUN':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(219,75,209,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'DOKO':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(214,188,126,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'GANDUSARI':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(139,107,237,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'GARUM':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(180,16,221,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'KADEMANGAN':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(113,215,18,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'KANIGORO':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(181,202,118,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'KESAMBEN':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(225,131,58,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'NGLEGOK':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(25,219,90,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'PANGGUNGREJO':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(234,31,109,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'PONGGOK':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(229,223,57,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'SANAN KULON':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(125,154,227,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'SELOREJO':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(204,46,149,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'SRENGAT':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(66,157,227,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'SUTOJAYAN':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(205,52,22,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'TALUN':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(142,237,115,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'UDANAWU':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(94,221,208,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'WATES':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(181,131,225,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'WLINGI':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(73,75,201,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'WONODADI':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(50,181,207,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'WONOTIRTO':
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(126,222,184,1.0)',
+                interactive: true,
+            }
+                    break;
+                default:
+                    return {
+                pane: 'pane_bataskecamatan3_1',
+                opacity: 1,
+                color: 'rgba(35,35,35,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1.0, 
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(207,111,122,1.0)',
+                interactive: true,
+            }
+                    break;
             }
         }
         map.createPane('pane_bataskecamatan3_1');
@@ -256,6 +574,9 @@
                     <tr>\
                         <th scope="row">Foto_Faske</th>\
                         <td>' + (feature.properties['Foto_Faske'] !== null ? '<img src="images/' + String(feature.properties['Foto_Faske']).replace(/[\\/:]/g, '_').trim().replace(/'/g, '\'').replace(/"/g, '&quot;') + '">' : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['titkor'] !== null ? autolinker.link(String(feature.properties['titkor']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -584,7 +905,7 @@
         });
         var overlaysTree = [
             {label: 'Fasilitas Kesehatan<br /><table><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_ApotekCakraHusada20.png" /></td><td>Apotek Cakra Husada 2</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_ApotekDivaSejahtera1.png" /></td><td>Apotek Diva Sejahtera</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_ApotekPrapatanKanigoro2.png" /></td><td>Apotek Prapatan Kanigoro</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_IHCRSMedikaUtama3.png" /></td><td>IHC RS Medika Utama</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_klinikmadina4.png" /></td><td>klinik madina</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_KlinikPuspaHusada5.png" /></td><td>Klinik Puspa Husada</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_KlinikUtamaAnNisaa6.png" /></td><td>Klinik Utama An-Nisaa\'</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_KlinikUtamaDMP7.png" /></td><td>Klinik Utama DMP</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_PuskesmasBacemCangkring8.png" /></td><td>Puskesmas Bacem Cangkring</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_PuskesmasGandusariBlitar9.png" /></td><td>Puskesmas Gandusari Blitar</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_PuskesmasNglegok10.png" /></td><td>Puskesmas Nglegok</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_PuskesmasPonggok11.png" /></td><td>Puskesmas Ponggok</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_PuskesmasSutojayan12.png" /></td><td>Puskesmas Sutojayan</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_RSWAVAHUSADAKESAMBEN13.png" /></td><td>RS WAVA HUSADA KESAMBEN</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_RSUAnandaSrengatBlitar14.png" /></td><td>RSU Ananda Srengat Blitar</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_RSUDSrengatKabupatenBlitar15.png" /></td><td>RSUD Srengat Kabupaten Blitar</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_RumahSakitUmumAlIttihad16.png" /></td><td>Rumah Sakit Umum Al - Ittihad</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_RumahSakitUmumAulia17.png" /></td><td>Rumah Sakit Umum Aulia</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_TeraHusada18.png" /></td><td>Tera Husada</td></tr><tr><td style="text-align: center;"><img src="legend/FasilitasKesehatan_2_UPTPuskesmasWlingi19.png" /></td><td>UPT Puskesmas Wlingi</td></tr></table>', layer: layer_FasilitasKesehatan_2},
-            {label: '<img src="legend/bataskecamatan3_1.png" /> batas kecamatan 3', layer: layer_bataskecamatan3_1},
+            {label: 'batas kecamatan 3<br /><table><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_BAKUNG0.png" /></td><td>BAKUNG</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_BINANGUN1.png" /></td><td>BINANGUN</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_DOKO2.png" /></td><td>DOKO</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_GANDUSARI3.png" /></td><td>GANDUSARI</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_GARUM4.png" /></td><td>GARUM</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_KADEMANGAN5.png" /></td><td>KADEMANGAN</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_KANIGORO6.png" /></td><td>KANIGORO</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_KESAMBEN7.png" /></td><td>KESAMBEN</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_NGLEGOK8.png" /></td><td>NGLEGOK</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_PANGGUNGREJO9.png" /></td><td>PANGGUNGREJO</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_PONGGOK10.png" /></td><td>PONGGOK</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_SANANKULON11.png" /></td><td>SANAN KULON</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_SELOREJO12.png" /></td><td>SELOREJO</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_SRENGAT13.png" /></td><td>SRENGAT</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_SUTOJAYAN14.png" /></td><td>SUTOJAYAN</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_TALUN15.png" /></td><td>TALUN</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_UDANAWU16.png" /></td><td>UDANAWU</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_WATES17.png" /></td><td>WATES</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_WLINGI18.png" /></td><td>WLINGI</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_WONODADI19.png" /></td><td>WONODADI</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_WONOTIRTO20.png" /></td><td>WONOTIRTO</td></tr><tr><td style="text-align: center;"><img src="legend/bataskecamatan3_1_21.png" /></td><td></td></tr></table>', layer: layer_bataskecamatan3_1},
             {label: "Google Satellite", layer: layer_GoogleSatellite_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
@@ -597,6 +918,29 @@
         });
         lay.addTo(map);
         setBounds();
+        var i = 0;
+        layer_bataskecamatan3_1.eachLayer(function(layer) {
+            var context = {
+                feature: layer.feature,
+                variables: {}
+            };
+            layer.bindTooltip((layer.feature.properties['WADMKC'] !== null?String('<div style="color: #323232; font-size: 10pt; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['WADMKC']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_bataskecamatan3_1'});
+            labels.push(layer);
+            totalMarkers += 1;
+              layer.added = true;
+              addLabel(layer, i);
+              i++;
+        });
+        resetLabels([layer_bataskecamatan3_1]);
+        map.on("zoomend", function(){
+            resetLabels([layer_bataskecamatan3_1]);
+        });
+        map.on("layeradd", function(){
+            resetLabels([layer_bataskecamatan3_1]);
+        });
+        map.on("layerremove", function(){
+            resetLabels([layer_bataskecamatan3_1]);
+        });
         </script>        
     </body>
 </html>
